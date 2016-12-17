@@ -1,6 +1,7 @@
 Welcome to the megnemite wiki!
 
 # Magnemite
+![](https://github.com/E7su/magnemite/blob/master/screenshots/magnemite_linux.png?raw=true)
 ![](https://github.com/E7su/magnemite/blob/master/screenshots/figure_1-2.png?raw=true)
 
 # LPF
