@@ -5,6 +5,7 @@ Welcome to the megnemite wiki!
 ![](https://github.com/E7su/magnemite/blob/master/screenshots/figure_1-2.png?raw=true)
 
 # Magnemite2
+![](https://github.com/E7su/magnemite/blob/master/screenshots/magnemite2_plot.png?raw=true)
 ![](https://github.com/E7su/magnemite/blob/master/screenshots/magnemite2.jpg?raw=true)
 ![](https://github.com/E7su/magnemite/blob/master/screenshots/magnemite_2graph.jpg?raw=true)
 
